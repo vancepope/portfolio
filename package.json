@@ -17,19 +17,19 @@
   },
   "homepage": "https://github.com/vancepope/portfolio#readme",
   "dependencies": {
-    "axios": "^0.18.0",
-    "body-parser": "^1.18.3",
+    "axios": "^0.31.1",
+    "body-parser": "^1.20.5",
     "bulma": "^0.7.2",
     "bulma-carousel": "^3.0.0",
     "bulma-extensions": "^3.0.0",
     "circleci": "^0.3.3",
     "dotenv": "^6.1.0",
-    "ejs": "^2.6.1",
-    "express": "^4.16.3",
+    "ejs": "^3.1.10",
+    "express": "^4.22.2",
     "force-ssl-heroku": "^1.0.2",
     "heroku-cli": "^7.0.9",
-    "morgan": "^1.9.1",
+    "morgan": "^1.10.1",
     "now": "^12.0.0-canary.89",
-    "twilio": "^3.20.0"
+    "twilio": "^6.0.2"
   }
 }
